@@ -225,7 +225,7 @@ local function createGUI()
     toggleBtn.TextSize = 18
     toggleBtn.Font = Enum.Font.GothamBold
     toggleBtn.Parent = frame
-    Instance.new("UICorner").CornerRadius = UDim.new(0, 😎
+    Instance.new("UICorner").CornerRadius = UDim.new(0, 8)
 
     toggleBtn.MouseButton1Click:Connect(function()
         CONFIG.Enabled = not CONFIG.Enabled
